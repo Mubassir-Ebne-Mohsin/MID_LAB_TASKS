@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="themeBtn">Switch to Dark Mode</button>
+
+    <h2 id="greeting"></h2>
+
+    <nav id="navbar">
+        <ul>
+            <li><a id="aboutBtn" href="#">About</a></li>
+            <li><a id="projectsBtn" href="#">Projects</a></li>
+            <li><a id="contactBtn" href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="aboutSection">
+        <h3>About Me</h3>
+        <p>I am a student learning Web Technologies.</p>
+    </section>
+
+    <section id="projectsSection" style="display:none;">
+        <h3>My Projects</h3>
+        <p>Project 1, Project 2, Project 3...</p>
+    </section>
+
+    <section id="contactSection" style="display:none;">
+        <h3>Contact Me</h3>
+
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" id="name">
+            <p class="error" id="nameError"></p>
+
+            <label>Email:</label>
+            <input type="text" id="email">
+            <p class="error" id="emailError"></p>
+
+            <label>Message:</label>
+            <textarea id="message"></textarea>
+            <p class="error" id="messageError"></p>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

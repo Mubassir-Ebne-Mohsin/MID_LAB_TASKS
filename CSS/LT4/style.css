@@ -1,0 +1,59 @@
+body{
+
+font-family: Arial, Helvetica, sans-serif;
+background-color:#f5f5f5;
+text-align: center;
+
+}
+.title{
+
+margin-top: 20px;
+margin-bottom: 20px;
+}
+
+.product-box{
+
+display: inline-block;
+width: 300px;
+background-color: white;
+border: 1px solid #ddd;
+padding: 15px;
+margin: 15px;
+text-align: center;
+border-radius: 8px;
+border-radius: 12px;
+
+}
+
+.product-box .price{
+width: 300px;
+
+text-align: center;
+
+}
+
+.product-box a{
+text-align: center;
+    display: inline;
+margin-top: 10px;
+padding: 8px 15px;
+background: greenyellow;
+color: white;
+text-decoration: none;
+border-radius: 4px;
+transition: background 0.3 ease;
+
+
+
+}
+
+
+
+.product-box:hover{
+
+outline: 3px solid red;
+outline-offset: 3px;
+transform: scale(1.05);
+
+
+}

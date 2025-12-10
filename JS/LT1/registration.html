@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Student Portal Registration</h2>
+
+    <form id="regForm">
+
+        <label>Full Name:</label>
+        <input type="text" id="fullName">
+        <p class="error" id="nameError"></p>
+
+        <label>Email:</label>
+        <input type="text" id="email">
+        <p class="error" id="emailError"></p>
+
+        <label>Password:</label>
+        <input type="password" id="password">
+        <p class="error" id="passError"></p>
+
+        <label>Confirm Password:</label>
+        <input type="password" id="confirmPassword">
+        <p class="error" id="confirmPassError"></p>
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone">
+        <p class="error" id="phoneError"></p>
+
+        <button type="submit">Register</button>
+
+        <h3 id="successMessage"></h3>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+body{
+
+font-family: Arial, Helvetica, sans-serif;
+padding: 10px;
+}
+
+.sidebar, .main-content, .ads{
+
+display: inline-block;
+height: 350px;
+vertical-align: top;
+padding: 12px;
+margin:-2px ;
+border: 2px solid #333;
+box-sizing: border-box;
+
+}
+.sidebar{
+font: 18px;
+width: 20%;
+background-color: #f0f8ff;
+}
+.sidebar h2{
+background-color: white;
+padding: 8px;
+}
+.sidebar a{
+color: #f0f8ff;
+background-color: #333;
+padding: 10px;
+display: flex;
+flex-direction: row;
+border: 2px solid white;
+text-align: center;
+font-size: 18px;
+text-decoration: none;
+text-align: center;
+}
+
+
+.main-content{
+width: 60%;
+background-color: blue;
+}
+.ads{
+
+width: 20%;
+background-color: cyan;
+}

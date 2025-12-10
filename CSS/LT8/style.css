@@ -1,0 +1,37 @@
+body{
+
+font-family: Arial, Helvetica, sans-serif;
+padding: 20px;
+}
+
+.box{
+
+width: 150px;
+height: 180px;
+border: 2px solid #333;
+padding: 10px;
+margin-bottom: 30px;
+background-color: #f4f4f4;
+
+}
+
+.visible{
+
+overflow: visible;
+
+}
+
+.hidden{
+
+overflow: hidden;
+
+}
+
+.scroll{
+overflow: scroll;
+
+}
+.auto{
+overflow: auto;
+
+}

@@ -1,0 +1,52 @@
+.H-title{
+
+    text-align: center;
+margin-top: 40px;
+}
+
+
+body{
+
+font-family: Arial, Helvetica, sans-serif;
+margin: 0;
+padding: 0;
+height: 2000px;
+}
+
+.contact-widget{
+position: fixed;
+bottom: 20px;
+right: 20px;
+width: 180px;
+background-color: cyan;
+color:black;
+padding: 30px;
+border-radius: 13px;
+border: 2px solid white;
+z-index: 9999;
+
+}
+
+.contact-widget:hover{
+background-color: greenyellow;
+}
+.contact-widget a{
+
+color: black;
+text-decoration:none;
+}
+
+.contact-widget a:hover{
+
+color: yellow;
+
+}
+h3{
+color: black;
+font-size: 18px;
+
+}
+p{
+margin: 5px 0;
+font-size: 14px;
+}

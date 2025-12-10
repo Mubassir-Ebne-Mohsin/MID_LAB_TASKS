@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Form Field Display</title>
+
+
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <label for="userType">Select Type:</label>
+    <select id="userType">
+
+
+        <option value="select">Select your option</option>
+
+        <option value="student">Student</option>
+
+        <option value="teacher">Teacher</option>
+
+
+    </select>
+
+    <div id="rollField" class="hidden">
+
+        <label>Roll Number:</label>
+        <input type="text" id="rollInput">
+        
+    </div>
+
+    <div id="departmentField" class="hidden">
+        <label>Department:</label>
+
+        <input type="text" id="deptInput">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
